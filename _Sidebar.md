@@ -1,4 +1,5 @@
 - [[Home|Home]]
+- [[Video tutorials|Video tutorials]]
 - [[Installation|Installation]]
 - [[Template Matching : How does it work ?|Template Matching, How does it work]]
 - [[Parameters|Parameters]]
