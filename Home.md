@@ -1,13 +1,15 @@
 # Introduction
 
-Welcome to the Wiki of Multi-Template matching in Fiji!
-
-The menu bar on the right side links the different wiki sections with instructions for installations, details about the implementation and parameters...  
-You can find a similar implementation in KNIME in this [repo](https://github.com/LauLauThom/MultipleTemplateMatching-KNIME).
+**Welcome to the Wiki of Multi-Template matching in Fiji!**
 
 Template matching is an algorithm that can be used for object-detections in grayscale images.  
 The algorithm computes the probability to find one (or several) template images provided by the user into a larger image.  
 For more theoretical details, see the section [[Template Matching : How does it work ?|Template Matching, How does it work]]
+
+The menu bar on the right side links the different wiki sections with instructions for installations, details about the implementation and parameters...  
+You can find a similar implementation in KNIME in this [repo](https://github.com/LauLauThom/MultipleTemplateMatching-KNIME).
+
+
 
 ## Citation
 If you use this implementation for your research, please cite:
