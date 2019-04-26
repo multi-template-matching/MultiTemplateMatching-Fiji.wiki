@@ -12,9 +12,9 @@ For more theoretical details, see the section [[Template Matching : How does it 
 ## Citation
 If you use this implementation for your research, please cite:
   
-Multi-Template Matching: a versatile tool for object-localization in microscopy images;
-Laurent SV Thomas, Jochen Gehrig
-bioRxiv 619338; doi: https://doi.org/10.1101/619338
+_Multi-Template Matching: a versatile tool for object-localization in microscopy images;_  
+_Laurent SV Thomas, Jochen Gehrig_  
+_bioRxiv 619338; doi: https://doi.org/10.1101/619338_
 
 ## Related resources
 
