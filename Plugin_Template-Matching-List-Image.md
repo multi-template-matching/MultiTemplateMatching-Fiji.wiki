@@ -1,4 +1,4 @@
-<img src="https://github.com/acquifer/RoiDetection/blob/master/Images/Screen_MatchListImage.JPG" alt="Form" width="600" height="450">
+<img src="https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/Screen_MatchListImage.JPG" alt="Form" width="600" height="450">
 
 For this plugin, a list of templates and a list of images (single plane, not stacks) can be provided as input files (i.e. they do not need to be open before the macro is run).  
 For each image, each template will be searched and the best match among them will be returned.

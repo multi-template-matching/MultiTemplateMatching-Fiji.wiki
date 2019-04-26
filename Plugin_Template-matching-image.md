@@ -1,6 +1,6 @@
 # Template Matching Image
 <p align="center">
-<img src="https://github.com/acquifer/RoiDetection/blob/master/Images/Screen_MatchImage.JPG" width="500" height="450" align="center">
+<img src="https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/Screen_MatchImage.JPG" width="500" height="450" align="center">
 </p>
 
 This plugin version takes as input a single template, and an image (or stack) for the target image.    
@@ -13,7 +13,7 @@ To do so, __draw a rectangular region of interest on the image before calling th
 With a stack, the ROI can be drawn on any slice and will be applied to the rest of the slices.
 <p align="center">
 <b>Image with ROI for search region (yellow)</b><br>
-<img src="https://github.com/acquifer/RoiDetection/blob/master/Images/FishRoi.JPG" align="center" alt="SearchRoi" width="300" height="300">
+<img src="https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/FishRoi.JPG" align="center" alt="SearchRoi" width="300" height="300">
 </p>
 
 The macro will return the detected region as a ROI and a result table with the dimensions of the bounding box and score.

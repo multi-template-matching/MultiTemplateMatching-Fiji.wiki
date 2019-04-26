@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/acquifer/RoiDetection/blob/master/Images/TemplateMatchingFolder.JPG" width="500" height="540" align="center">
+<img src="https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/TemplateMatchingFolder.JPG" width="500" height="540" align="center">
 </p>
 
 - _Template file or Template folder_ : Path to the template file or to a folder containing the templates    

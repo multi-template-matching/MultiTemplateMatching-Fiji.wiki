@@ -1,6 +1,6 @@
 ## Overview
 <p align="center">
-<img src="https://github.com/acquifer/RoiDetection/blob/master/Images/TemplateMatching_Montage.png" alt="Montage" width="700" height="250">
+<img src="https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/TemplateMatching_Montage.png" alt="Montage" width="700" height="250">
 </p>
 
 __1.a)__ Template and __1.c)__, __1.d)__ searched image  
@@ -19,7 +19,7 @@ __with a difference score__, a high probability correspond to a low score (low d
 The correlation map is computed for each image with every template provided.  
 
 <p align="center">
-<img src="https://github.com/acquifer/RoiDetection/blob/master/Images/TemplateMatching.png" alt="TemplateMatching_Perspective" width="850" height="220">
+<img src="https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/TemplateMatching.png" alt="TemplateMatching_Perspective" width="850" height="220">
 </p>
 
 ## 2) Extrema detection
@@ -40,7 +40,7 @@ If multiple templates are provided, the NMS is performed on the full set of extr
 
 
 <p align="center">
-<img src="https://github.com/acquifer/RoiDetection/blob/master/Images/NMS.png" alt="NMS" width="400" height="200">
+<img src="https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/NMS.png" alt="NMS" width="400" height="200">
 </p>
 
 ## 4) Resulting detections

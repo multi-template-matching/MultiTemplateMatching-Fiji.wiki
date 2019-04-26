@@ -1,5 +1,5 @@
 <p align="center">
-<img src=https://github.com/acquifer/RoiDetection/blob/master/Images/GUI_Fiji_Annotated.png width="500" height="450" align="center">
+<img src=https://github.com/LauLauThom/MultiTemplateMatching/blob/master/Images/GUI_Fiji_Annotated.png width="500" height="450" align="center">
 </p>
 
 ## Input images
