@@ -63,5 +63,6 @@ Dataset available on Zenodo
 <img src="https://github.com/acquifer/RoiDetection/blob/master/Images/EggDetected.png" alt="MedakaEgg" width="250" height="250">
 <img src="https://github.com/acquifer/RoiDetection/blob/master/Images/MontageEgg.png" alt="MontageEgg" width="650" height="250">  
 
+Image courtesy Jakob Gierten (COS, Heidelberg)
 Dataset available on Zenodo  
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2650147.svg)](https://doi.org/10.5281/zenodo.2650147)
