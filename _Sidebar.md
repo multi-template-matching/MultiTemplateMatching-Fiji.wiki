@@ -8,6 +8,7 @@
 - [[Plugin : Template matching image|Plugin_Template matching image]]
 - [[Plugin : Template Matching Folder|Plugin_Template Matching Folder]]
 - [[Plugin : Template Matching List Image|Plugin_Template Matching List Image]]
+- [[Macro-recording|Macro-recording]]
 - [[Save and Open regions of interest|Save and Open regions of interest]]
 - [[Issues|Issues]]
 
