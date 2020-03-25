@@ -23,5 +23,5 @@ ROI can be saved from the ROI Manager :
 ## Macro-Recording
 This macro is also recordable.  
 ```
-run("Template Matching Folder", "template=[C:/Users/Laurent Thomas/Documents/Template] image=[C:/Users/Laurent Thomas/Documents/Images] rectangular_search_roi=[] flip_template_vertically rotate=[] matching_method=[Normalised 0-mean cross-correlation] number_of_templates=1 score_threshold=0.50 min_peak_height=0.10 maximal_overlap=0.25 open_images add_roi");
+run("Template Matching Folder", "template=[C:/Users/Laurent Thomas/Documents/Template] image=[C:/Users/Laurent Thomas/Documents/Images] rectangular_search_roi=[] flip_template_vertically rotate=[] matching_method=[Normalised 0-mean cross-correlation] number_of_objects=1 score_threshold=0.50 min_peak_height=0.10 maximal_overlap=0.25 open_images add_roi");
 ```
