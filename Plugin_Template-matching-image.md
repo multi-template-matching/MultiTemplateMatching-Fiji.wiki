@@ -22,7 +22,7 @@ The macro will return the detected region as a ROI and a result table with the d
 This macro can be recorded using the macro-recorder to be used in custom-made macro scripts.  
 The macro command looks like the following.
 ```
-run("Template Matching Image", "template=Head.tif image=Fish.tif rotate=[] matching_method=[Normalised 0-mean cross-correlation] number_of_templates=1 score_threshold=0.50 min_peak_height=0.10 maximal_overlap=0.25 add_roi");
+run("Template Matching Image", "template=Head.tif image=Fish.tif rotate=[] matching_method=[Normalised 0-mean cross-correlation] number_of_objects=1 score_threshold=0.50 min_peak_height=0.10 maximal_overlap=0.25 add_roi");
 ```
 Thus the macro can e.g. be called with other images simply by replacing the fields `template` and `image` with the names of other opened images.  
 
@@ -31,5 +31,5 @@ A search region can also be defined to limit the search by setting a rectangular
 ```
 selectImage("Fish.tif");
 makeRectangle(0, 0, 50, 50); // x, y, width, height
-run("Template Matching Image", "template=Head.tif image=Fish.tif rotate=[] matching_method=[Normalised 0-mean cross-correlation] number_of_templates=1 score_threshold=0.50 min_peak_height=0.10 maximal_overlap=0.25 add_roi");
+run("Template Matching Image", "template=Head.tif image=Fish.tif rotate=[] matching_method=[Normalised 0-mean cross-correlation] number_of_objects=1 score_threshold=0.50 min_peak_height=0.10 maximal_overlap=0.25 add_roi");
 ```
