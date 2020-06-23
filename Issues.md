@@ -13,7 +13,7 @@ Another solution is to download the ImageJ-launcher from the GitHub repository (
 
 - **Multiple object detection does not work**  
 The plugin does not work with ImageJ 1.52n due to a bug in the maxima detection function of ImageJ.
-This bug is fixed in ImageJ 1.52o (or daily build)
+This bug is fixed since ImageJ 1.52o.
 
 - **`No module named bytedeco`**  
 -> You probably did not activate the IJ-OpenCV update site
